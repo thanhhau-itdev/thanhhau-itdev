@@ -25,18 +25,18 @@
 
 ### Development Stats
 <!--START_SECTION:waka-->
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-31-blue?style=flat)
 
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   186 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.26 % 
-Tuesday                  173 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.12 % 
-Wednesday                140 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.24 % 
-Thursday                 118 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.31 % 
-Friday                   143 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-Saturday                 170 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.86 % 
-Sunday                   214 commits         █████░░░░░░░░░░░░░░░░░░░░   18.71 % 
+Monday                   186 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.92 % 
+Tuesday                  173 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.81 % 
+Wednesday                158 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.53 % 
+Thursday                 118 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.10 % 
+Friday                   143 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.24 % 
+Saturday                 176 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.07 % 
+Sunday                   214 commits         █████░░░░░░░░░░░░░░░░░░░░   18.32 % 
 ```
 
 
@@ -44,19 +44,36 @@ Sunday                   214 commits         █████░░░░░░�
 
 ```text
 🔥 Editors: 
-PhpStorm                 51 mins             █████████████████████████   100.00 % 
+Claude Code              4 mins              █████████████████████████   99.35 % 
+PhpStorm                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
 
 💻 Operating System: 
-Windows                  51 mins             █████████████████████████   100.00 % 
+Windows                  4 mins              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 4 mins (99.35%)
+
+✍️ 0 lines written by AI, 431 lines written by hand (0.0% AI-written)
+
+🔤 118,612 Input Tokens, 6,521 Output Tokens
+
+💵 $0.77 Estimated AI Cost This Week
+
+🧠 2 AI Sessions, 1 AI Prompts
+
+Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📚 Verbose Prompter — average 12,891 characters per prompt
+🎯 One-Shot Prompter — average 0 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 16/12/2026 00:51:23 UTC
+ Last Updated on 20/12/2026 04:29:02 UTC
 <!--END_SECTION:waka-->
 
